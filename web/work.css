@@ -1,0 +1,270 @@
+.panel {
+  padding: 26px;
+  margin: 24px 0;
+  overflow-wrap: anywhere;
+}
+.panel fieldset {
+  min-width: 0;
+}
+.hint,
+.instructions p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+.fields:empty {
+  display: none;
+}
+.wide {
+  grid-column: 1/-1;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 560;
+}
+.panel :is(input:not([type="checkbox"]), select, textarea),
+.tableSearch {
+  display: block;
+  background: var(--soft);
+  border-radius: 9px;
+  border: 1px solid var(--edge);
+  padding: 11px;
+  margin-top: 7px;
+  font-weight: 420;
+  width: 100%;
+  font-size: 16px;
+  accent-color: var(--accent);
+}
+.panel textarea,
+.panel pre {
+  font: 14px/1.65 monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.panel pre,
+.preview {
+  background: var(--soft);
+  max-height: 480px;
+  overflow: auto;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 14px 0;
+}
+.panel input[type="checkbox"] {
+  display: block;
+  margin-top: 14px;
+  width: 22px;
+  height: 22px;
+  accent-color: var(--accent);
+}
+.actions {
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+}
+.panel button {
+  border-radius: 10px;
+  padding: 11px 17px;
+  background: var(--soft);
+  font-weight: 560;
+  font-size: 14px;
+  min-height: 42px;
+}
+.panel button svg {
+  width: 18px;
+  height: 18px;
+}
+.panel .primary {
+  background: #eb5116;
+  color: white;
+}
+.panel .primary:hover {
+  background: #c44109;
+}
+.panel button:disabled {
+  cursor: default;
+  opacity: 0.48;
+}
+.panel .drop {
+  flex-direction: column;
+  width: 100%;
+  padding: 32px 6px;
+  border: 1px dashed var(--muted);
+  margin-bottom: 16px;
+}
+.drop span,
+.drop svg,
+.download {
+  color: var(--link);
+}
+.panel .drop svg {
+  width: 32px;
+  height: 32px;
+}
+.drop small {
+  color: var(--muted);
+}
+.panel .drop:is(:hover, .drag) {
+  border-color: var(--accent);
+  background: var(--hero);
+}
+.panel img,
+.panel canvas {
+  margin: 14px auto;
+  max-width: 100%;
+  max-height: 400px;
+  width: auto;
+}
+.fileline {
+  font-size: 14px;
+  gap: 4px;
+  margin: 5px 0;
+}
+.fileline span {
+  margin-right: auto;
+}
+.fileline button {
+  padding: 10px;
+}
+.status,
+.error {
+  margin-top: 18px;
+}
+.error,
+.removed {
+  color: #ca3333;
+  background: #ffe8e8;
+}
+.added {
+  color: #12694d;
+  background: #cdfae4;
+}
+.removed {
+  text-decoration: line-through;
+}
+.error {
+  padding: 12px;
+  border-radius: 8px;
+}
+.result h2 {
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+.download {
+  margin: 12px 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.instructions {
+  color: var(--muted);
+}
+summary {
+  cursor: pointer;
+  margin: 10px 0;
+  font-weight: 550;
+}
+.preview :is(h1, h2, h3) {
+  margin: 12px 0;
+  display: block;
+}
+.preview ul,
+.preview ol {
+  list-style: revert;
+  padding-left: 20px;
+}
+.preview a {
+  text-decoration: underline;
+}
+.preview details {
+  padding-left: 15px;
+}
+.scroll {
+  overflow: auto;
+  max-height: 480px;
+}
+td,
+th {
+  padding: 10px;
+  border: 1px solid var(--edge);
+  white-space: nowrap;
+}
+th {
+  background: var(--soft);
+}
+.toolsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+.toolsGrid > div {
+  text-align: center;
+  padding: 8px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+}
+.toolsGrid .row {
+  justify-content: center;
+}
+.toolsGrid button {
+  padding: 8px;
+}
+.toolsGrid img {
+  max-height: 160px;
+}
+.panel iframe {
+  background: white;
+  width: 100%;
+  height: 350px;
+}
+.clock {
+  font-size: clamp(24px, 6vw, 56px);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  margin: 20px auto;
+}
+.panel canvas {
+  touch-action: none;
+}
+.panel .selectable {
+  cursor: crosshair;
+}
+.panel .board {
+  position: relative;
+  width: fit-content;
+  margin: auto;
+}
+.board .box {
+  position: absolute;
+  border: 2px dashed #fc6021;
+  background: #ff600e22;
+  pointer-events: none;
+}
+.panel .board img {
+  margin: 0;
+  touch-action: none;
+}
+.result img {
+  background: repeating-conic-gradient(#eee 0 25%, white 0 50%) 0/16px 16px;
+}
+.result p {
+  margin: 12px 0;
+}
+@media (max-width: 600px) {
+  .panel {
+    padding: 16px;
+  }
+  .panel button {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .fields {
+    display: flex;
+    flex-direction: column;
+  }
+}

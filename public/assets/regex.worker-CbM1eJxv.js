@@ -1,0 +1,1 @@
+self.onmessage=({data:{a:t,pattern:a,flags:e}})=>{try{const s=new RegExp(a,e.includes("g")?e:e+"g"),o=[];for(const r of t.matchAll(s)){if(o.length>=1e4)throw Error("Too many matches. Narrow your pattern.");o.push([r.index,r[0]])}postMessage({matches:o})}catch(s){postMessage({error:s.message})}};
